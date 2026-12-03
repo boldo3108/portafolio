@@ -260,6 +260,18 @@ main{min-width:0;max-width:1180px;width:100%;justify-self:center}
 .dl.off{background:var(--glass-3);color:var(--faint);pointer-events:none;cursor:not-allowed}
 .note{color:var(--muted);padding:16px 18px}
 .note em{font-style:normal;color:var(--ink)}
+/* Apoyo con PayPal */
+.support{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;flex-wrap:wrap}
+.support .txt{display:flex;align-items:center;gap:14px;min-width:0}
+.support .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,138,61,.16);color:var(--orange)}
+.support .ic svg{width:19px;height:19px}
+.support h2{font-size:16px}
+.support p{color:var(--muted)}
+.pp{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px;border-radius:999px;background:var(--ink);color:#16120F;text-decoration:none;font-weight:500;white-space:nowrap;transition:transform .2s,opacity .2s}
+.pp:hover{opacity:.9;transform:translateY(-1px)}
+.pp svg{width:15px;height:15px;color:var(--orange)}
+.chip.heart svg{width:13px;height:13px;color:var(--orange)}
+@media (max-width:620px){.support .pp{width:100%;justify-content:center}}
 
 /* Sobre mí */
 .about{display:grid;grid-template-columns:320px 1fr;gap:14px;align-items:start}
@@ -378,6 +390,7 @@ main{min-width:0;max-width:1180px;width:100%;justify-self:center}
       </div>
       <div class="apps" data-apps="all"></div>
       <p class="note glass">Todas son gratis y no necesitan instalación. Como son apps independientes sin firma digital, Windows puede mostrar «Windows protegió su PC»: toca <em>Más información → Ejecutar de todas formas</em>.</p>
+      <div class="support glass"><div class="txt"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C1 8.8 2.9 5 6.6 5c2.1 0 3.5 1.1 5.4 3 1.9-1.9 3.3-3 5.4-3 3.7 0 5.6 3.8 4.2 6.9C19.5 16.4 12 21 12 21z"/></svg></span><div><h2>¿Te sirvió alguna app?</h2><p>Todas son gratis. Si quieres apoyar para que siga creando, invítame un café.</p></div></div><a class="pp" href="https://www.paypal.com/donate/?business=5H9PZGEVKELEJ&amp;no_recurring=0&amp;currency_code=USD" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C1 8.8 2.9 5 6.6 5c2.1 0 3.5 1.1 5.4 3 1.9-1.9 3.3-3 5.4-3 3.7 0 5.6 3.8 4.2 6.9C19.5 16.4 12 21 12 21z"/></svg>Apóyame con PayPal</a></div>
     </section>
 
     <!-- SOBRE MÍ -->
@@ -388,7 +401,7 @@ main{min-width:0;max-width:1180px;width:100%;justify-self:center}
           <img class="photo" src="foto.jpg" alt="Foto de Patricio" width="132" height="132">
           <h2>Patricio</h2>
           <span class="mono" style="color:var(--muted)">Boldo3108</span>
-          <div class="actions"><a class="chip mono" href="mailto:pbustamante@outlook.es">Correo</a><a class="chip mono" href="https://github.com/boldo3108" target="_blank" rel="noopener">GitHub</a></div>
+          <div class="actions"><a class="chip mono" href="mailto:pbustamante@outlook.es">Correo</a><a class="chip mono" href="https://github.com/boldo3108" target="_blank" rel="noopener">GitHub</a><a class="chip mono heart" href="https://www.paypal.com/donate/?business=5H9PZGEVKELEJ&amp;no_recurring=0&amp;currency_code=USD" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.1C1 8.8 2.9 5 6.6 5c2.1 0 3.5 1.1 5.4 3 1.9-1.9 3.3-3 5.4-3 3.7 0 5.6 3.8 4.2 6.9C19.5 16.4 12 21 12 21z"/></svg>Apóyame</a></div>
         </div>
         <div class="about-col">
         <div class="panel glass about-text">
